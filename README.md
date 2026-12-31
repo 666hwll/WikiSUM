@@ -7,5 +7,5 @@ Summarize Wikipedia Articles and ask the original with AI.
 [![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
 
 ## UPDATE:
-Migrated to python 3.12 and uv.
-Switched to google cloud tts because suno takes up too many resources to remain portable.
+- Migrated to python 3.12 and uv.
+- Switched to google cloud tts because suno takes up too many resources to remain portable.
