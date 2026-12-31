@@ -1,4 +1,4 @@
-# WikiSUM - portable Wikireader [![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
+# WikiSUM - portable Wikireader 
 Summarize Wikipedia Articles and ask the original with AI.
 - This uses two specialised models for summarization and question answering - using the huggingface library.
 - It works portable, as it only needs an active internet connection first to download the models and later on to get the articles.
